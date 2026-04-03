@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.tidiany.jfxmavendb.controller.ProductListController">
+<top>
+    <HBox spacing="10" style="-fx-padding: 10;">
+        <TextField fx:id="searchField" promptText="Rechercher..." HBox.hgrow="ALWAYS"/>
+        <Button text="Rechercher" onAction="#handleSearch"/>
+        <Button text="Nouveau produit" onAction="#handleNew" style="-fx-background-color: #2196F3; -fx-text-fill: white;"/>
+        <Button text="Déconnexion" onAction="#handleLogout"/>
+    </HBox>
+</top>
+<center>
+    <TableView fx:id="productTable" style="-fx-padding: 10;">
+        <columns>
+            <TableColumn fx:id="colName" text="Nom" prefWidth="200"/>
+            <TableColumn fx:id="colCategory" text="Catégorie" prefWidth="150"/>
+            <TableColumn fx:id="colPrice" text="Prix" prefWidth="100"/>
+            <TableColumn fx:id="colStock" text="Stock" prefWidth="80"/>
+            <TableColumn fx:id="colActions" text="Actions" prefWidth="150"/>
+        </columns>
+    </TableView>
+</center>
+</BorderPane>
